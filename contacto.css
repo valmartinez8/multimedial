@@ -1,0 +1,166 @@
+/* ===================================
+   CONTACTO.CSS
+   =================================== */
+.contact-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 8rem 4rem 6rem;
+  overflow: hidden;
+}
+.contact-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 60% at 0% 50%, rgba(74,191,181,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 100% 30%, rgba(169,107,177,0.06) 0%, transparent 60%);
+}
+.contact-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* LEFT */
+.contact-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--black);
+  margin: 0.75rem 0 1.2rem;
+}
+.contact-title em { font-style: italic; color: var(--violet); }
+.contact-lead {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--black);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+.contact-body {
+  font-size: 0.95rem;
+  color: var(--gray-text);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+.contact-mail-inline {
+  color: var(--violet);
+  font-weight: 500;
+  transition: opacity var(--transition);
+}
+.contact-mail-inline:hover { opacity: 0.75; }
+.contact-social {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.contact-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border: 1.5px solid var(--gray-mid);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gray-text);
+  transition: all var(--transition);
+}
+.contact-social-link:hover {
+  color: var(--violet);
+  border-color: var(--violet-light);
+  background: var(--violet-pale);
+}
+
+/* RIGHT - FORM */
+.contact-form-card {
+  background: var(--white);
+  border: 1px solid var(--gray-mid);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-card);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--black);
+}
+.form-label span { color: var(--violet); }
+.form-input {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--black);
+  background: var(--gray-soft);
+  border: 1.5px solid var(--gray-mid);
+  border-radius: var(--radius-md);
+  padding: 0.75rem 1rem;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+  -webkit-appearance: none;
+}
+.form-input::placeholder { color: var(--gray-text); opacity: 0.7; }
+.form-input:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(74,191,181,0.15);
+  background: var(--white);
+}
+.form-select { cursor: pointer; }
+.form-textarea { resize: vertical; min-height: 100px; }
+.form-group.error .form-input {
+  border-color: #e05c5c;
+  box-shadow: 0 0 0 3px rgba(224,92,92,0.1);
+}
+.form-group.error::after {
+  content: 'Este campo es obligatorio';
+  font-size: 0.78rem;
+  color: #e05c5c;
+  margin-top: 0.2rem;
+}
+.form-submit {
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  padding: 1rem;
+}
+
+/* SUCCESS */
+.form-success {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.form-success-icon {
+  font-size: 3rem;
+  color: var(--teal);
+  margin-bottom: 1rem;
+  animation: sparkle-rotate 3s linear infinite;
+}
+.form-success-title {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-style: italic;
+  color: var(--violet);
+  margin-bottom: 0.75rem;
+}
+.form-success-body {
+  font-size: 1rem;
+  color: var(--gray-text);
+  line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+  .contact-section { padding: 8rem 1.5rem 4rem; }
+  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/jpeg" href="assets/val-logo.jpg" />
+  <title>Contacto — Val Martínez</title>
+  <meta name="description" content="¿Tenés un proyecto? Contame tu idea y empecemos a trabajar juntos." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="contacto.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="nav-logo" href="index.html" aria-label="Ir al inicio"><img src="assets/val-logo.jpg" alt="Val" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="adn.html">ADN</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="nav-burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <section class="contact-section">
+    <div class="contact-bg"></div>
+    <div class="contact-grid">
+
+      <!-- LEFT: Copy -->
+      <div class="contact-left">
+        <span class="section-label reveal">Empecemos</span>
+        <h1 class="contact-title reveal reveal-delay-1">¡Trabajemos<br><em>juntos!</em></h1>
+        <p class="contact-lead reveal reveal-delay-2">
+          ¿Tenés una idea, un proyecto o una marca que querés potenciar? ✨
+        </p>
+        <p class="contact-body reveal reveal-delay-2">
+          Completá el formulario y contame qué estás buscando. No hace falta que tengas todo resuelto; si tenés una idea, una necesidad o simplemente ganas de darle una vuelta a tu marca, ya es un buen punto de partida.
+        </p>
+        <p class="contact-body reveal reveal-delay-3">
+          Voy a responderte lo antes posible para conocernos un poco mejor y ver cómo podemos trabajar juntos 💜<br>
+          Y si te resulta más cómodo, también podés escribirme directamente a<br>
+          <a href="mailto:valeriamartinez.agm@gmail.com" class="contact-mail-inline">valeriamartinez.agm@gmail.com</a>
+        </p>
+        <div class="contact-social reveal reveal-delay-4">
+          <a href="#" target="_blank" rel="noopener" class="contact-social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="#" target="_blank" rel="noopener" class="contact-social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div class="contact-right reveal reveal-delay-1">
+        <div class="contact-form-card">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="nombre" class="form-label">Nombre y Apellido <span aria-hidden="true">*</span></label>
+              <input type="text" id="nombre" name="nombre" class="form-input" required autocomplete="name" placeholder="Tu nombre completo" />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" class="form-input" required autocomplete="email" placeholder="tucorreo@ejemplo.com" />
+            </div>
+            <div class="form-group">
+              <label for="telefono" class="form-label">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" class="form-input" autocomplete="tel" placeholder="+54 9 11 0000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="servicio" class="form-label">¿Qué tipo de servicio necesitás? <span aria-hidden="true">*</span></label>
+              <select id="servicio" name="servicio" class="form-input form-select" required>
+                <option value="" disabled selected>Elegí una opción...</option>
+                <option value="branding">Branding e Identidad Visual</option>
+                <option value="social">Social Media &amp; Contenido Digital</option>
+                <option value="multimedia">Producción Creativa con IA</option>
+                <option value="auditoria">Estrategia y Auditoría de Marca</option>
+                <option value="otro">Otro / No estoy segura/o</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="proyecto" class="form-label">¿Cómo se llama tu marca/proyecto y de qué se trata? <span aria-hidden="true">*</span></label>
+              <textarea id="proyecto" name="proyecto" class="form-input form-textarea" required rows="4" placeholder="Contame todo lo que puedas. Si podés ser lo más detallista posible, mejor :)"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">
+              <span class="form-submit-text">Enviar mensaje</span>
+              <span class="form-submit-icon" aria-hidden="true">→</span>
+            </button>
+          </form>
+          <!-- Success state -->
+          <div class="form-success" id="form-success" aria-live="polite" hidden>
+            <div class="form-success-icon" aria-hidden="true">✦</div>
+            <h3 class="form-success-title">¡Mensaje enviado!</h3>
+            <p class="form-success-body">Gracias por escribirme 💜 Te respondo a la brevedad para que empecemos a conocernos.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="mailto:valeriamartinez.agm@gmail.com" class="footer-email">valeriamartinez.agm@gmail.com</a>
+    <nav class="footer-links">
+      <a href="#" target="_blank" rel="noopener">linkedin</a>
+      <a href="#" target="_blank" rel="noopener">instagram</a>
+    </nav>
+    <p class="footer-copy">Política de privacidad &nbsp;·&nbsp; © 2026 Creado por Valeria Martínez</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // Form validation & fake submit
+    const form = document.getElementById('contact-form');
+    const success = document.getElementById('form-success');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      let valid = true;
+
+      form.querySelectorAll('[required]').forEach(field => {
+        const group = field.closest('.form-group');
+        if (!field.value.trim()) {
+          valid = false;
+          group.classList.add('error');
+        } else {
+          group.classList.remove('error');
+        }
+      });
+
+      if (valid) {
+        // Here you'd add your actual form submission (Formspree, Netlify Forms, etc.)
+        // For now, show success state
+        form.style.opacity = '0';
+        form.style.transform = 'translateY(-10px)';
+        form.style.transition = 'all 0.3s ease';
+        setTimeout(() => {
+          form.hidden = true;
+          success.hidden = false;
+          success.style.animation = 'panel-in 0.5s ease forwards';
+        }, 300);
+      }
+    });
+
+    // Remove error on input
+    form.querySelectorAll('.form-input').forEach(field => {
+      field.addEventListener('input', () => {
+        field.closest('.form-group')?.classList.remove('error');
+      });
+    });
+  </script>
+</body>
+</html>

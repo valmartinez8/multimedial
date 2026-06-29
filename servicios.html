@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/jpeg" href="assets/val-logo.jpg" />
+  <title>Servicios — Val Martínez</title>
+  <meta name="description" content="Servicios de diseño: Branding, Social Media, Producción Creativa con IA y Auditoría de Marca. Paquetes a medida." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="servicios.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="nav-logo" href="index.html" aria-label="Ir al inicio"><img src="assets/val-logo.jpg" alt="Val" /></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="adn.html">ADN</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="nav-burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO SERVICIOS -->
+  <section class="services-hero">
+    <div class="services-hero-bg"></div>
+    <div class="services-hero-content">
+      <span class="section-label reveal">Lo que ofrezco</span>
+      <h1 class="section-title reveal reveal-delay-1">Lo pedís, <em>lo tenés</em></h1>
+      <p class="section-subtitle reveal reveal-delay-2">
+        Cada proyecto es distinto, por eso me gusta adaptarme a lo que cada uno necesita. Ya sea que estés dando tus primeros pasos, quieras renovar tu imagen o necesites contenido para comunicar mejor, puedo ayudarte con soluciones creativas, estratégicas y hechas a medida.
+      </p>
+    </div>
+  </section>
+
+  <!-- TABS -->
+  <section class="section services-tabs-section">
+    <div class="services-tabs-wrap">
+      <div class="services-tabs" role="tablist" aria-label="Categorías de servicios">
+        <button class="services-tab active" role="tab" aria-selected="true" aria-controls="panel-branding" id="tab-branding" data-target="branding">
+          Branding e Identidad Visual
+        </button>
+        <button class="services-tab" role="tab" aria-selected="false" aria-controls="panel-social" id="tab-social" data-target="social">
+          Social Media
+        </button>
+        <button class="services-tab" role="tab" aria-selected="false" aria-controls="panel-multimedia" id="tab-multimedia" data-target="multimedia">
+          Producción Creativa con IA
+        </button>
+        <button class="services-tab" role="tab" aria-selected="false" aria-controls="panel-auditoria" id="tab-auditoria" data-target="auditoria">
+          Auditoría de Marca
+        </button>
+      </div>
+      <div class="services-tab-indicator" aria-hidden="true"></div>
+    </div>
+
+    <!-- PANEL: BRANDING -->
+    <div class="services-panel active" id="panel-branding" role="tabpanel" aria-labelledby="tab-branding">
+      <div class="services-panel-intro reveal">
+        <p class="services-panel-desc">Para marcas que necesitan una imagen sólida, coherente y profesional. Construimos juntos una identidad que te represente y que perdure.</p>
+        <ul class="services-panel-includes">
+          <li>Diseño de logotipo</li>
+          <li>Sistema visual de marca</li>
+          <li>Paleta cromática</li>
+          <li>Tipografías</li>
+          <li>Manual de identidad</li>
+          <li>Aplicaciones de marca</li>
+          <li>Papelería corporativa</li>
+        </ul>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-badge">Básico</div>
+          <div class="pricing-icon" aria-hidden="true">✦</div>
+          <h3 class="pricing-name">Semilla</h3>
+          <p class="pricing-desc">Para proyectos en sus primeros pasos que necesitan una identidad esencial y funcional.</p>
+          <ul class="pricing-features">
+            <li>Diseño de logotipo (2 propuestas + 1 revisión)</li>
+            <li>Paleta cromática</li>
+            <li>Tipografías seleccionadas</li>
+            <li>Versiones en color/B&N</li>
+            <li>Archivos fuente editables</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+        <article class="pricing-card pricing-card-featured reveal reveal-delay-2">
+          <div class="pricing-badge pricing-badge-featured">Recomendado</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦</div>
+          <h3 class="pricing-name">Raíces</h3>
+          <p class="pricing-desc">Para marcas que quieren construir una identidad completa y diferencial desde cero.</p>
+          <ul class="pricing-features">
+            <li>Todo lo del plan Semilla</li>
+            <li>Sistema visual de marca completo</li>
+            <li>Manual de identidad (12+ páginas)</li>
+            <li>Aplicaciones de marca (3 piezas)</li>
+            <li>Papelería corporativa básica</li>
+            <li>3 revisiones incluidas</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-primary">Lo quiero</a>
+        </article>
+        <article class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-badge">Pro</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦✦</div>
+          <h3 class="pricing-name">Florece</h3>
+          <p class="pricing-desc">Para marcas que quieren una identidad robusta, escalable y totalmente desarrollada.</p>
+          <ul class="pricing-features">
+            <li>Todo lo del plan Raíces</li>
+            <li>Estrategia de comunicación visual</li>
+            <li>Manual de identidad extendido (20+ pág)</li>
+            <li>Aplicaciones de marca (6+ piezas)</li>
+            <li>Papelería corporativa completa</li>
+            <li>Adaptación para digital y redes</li>
+            <li>Revisiones por etapas</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- PANEL: SOCIAL MEDIA -->
+    <div class="services-panel" id="panel-social" role="tabpanel" aria-labelledby="tab-social">
+      <div class="services-panel-intro reveal">
+        <p class="services-panel-desc">Para marcas que necesitan presencia constante y coherente en redes. Piezas con identidad que comunican y conectan.</p>
+        <ul class="services-panel-includes">
+          <li>Diseño de piezas para Instagram</li>
+          <li>Carruseles</li>
+          <li>Historias destacadas</li>
+          <li>Banners</li>
+          <li>Campañas promocionales</li>
+          <li>Adaptación de identidad visual a redes</li>
+        </ul>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-badge">Básico</div>
+          <div class="pricing-icon" aria-hidden="true">✦</div>
+          <h3 class="pricing-name">Presencia</h3>
+          <p class="pricing-desc">Para cuentas que dan sus primeros pasos con contenido visual profesional.</p>
+          <ul class="pricing-features">
+            <li>8 piezas para feed/mes</li>
+            <li>4 historias diseñadas</li>
+            <li>2 formatos de plantilla reutilizable</li>
+            <li>1 revisión por pieza</li>
+            <li>Entrega en formato listo para publicar</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+        <article class="pricing-card pricing-card-featured reveal reveal-delay-2">
+          <div class="pricing-badge pricing-badge-featured">Recomendado</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦</div>
+          <h3 class="pricing-name">Consistencia</h3>
+          <p class="pricing-desc">Para marcas que quieren una presencia sólida y coherente mes a mes.</p>
+          <ul class="pricing-features">
+            <li>16 piezas para feed/mes</li>
+            <li>8 historias + 1 set de destacadas</li>
+            <li>1 carrusel informativo</li>
+            <li>Plantillas de marca personalizadas</li>
+            <li>2 revisiones por pieza</li>
+            <li>Adaptación de paleta y tipografía</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-primary">Lo quiero</a>
+        </article>
+        <article class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-badge">Pro</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦✦</div>
+          <h3 class="pricing-name">Impacto</h3>
+          <p class="pricing-desc">Para marcas que quieren dominar su presencia visual en todas las plataformas.</p>
+          <ul class="pricing-features">
+            <li>24 piezas para feed/mes</li>
+            <li>12 historias + sets de destacadas completos</li>
+            <li>2 carruseles + 1 campaña especial</li>
+            <li>Banners para otras plataformas</li>
+            <li>Revisiones por etapas</li>
+            <li>Reportes mensuales de rendimiento visual</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- PANEL: MULTIMEDIA & IA -->
+    <div class="services-panel" id="panel-multimedia" role="tabpanel" aria-labelledby="tab-multimedia">
+      <div class="services-panel-intro reveal">
+        <p class="services-panel-desc">Para marcas que necesitan campañas visuales diferentes, ágiles y con estética propia. La IA se usa como herramienta dentro del proceso creativo: dirección visual, composición, edición y adaptación final a piezas reales.</p>
+        <ul class="services-panel-includes">
+          <li>Dirección visual y concepto de campaña</li>
+          <li>Piezas finales listas para publicar</li>
+          <li>Recursos visuales creados con IA</li>
+          <li>Edición de video y motion graphics</li>
+          <li>Composición, retoque y adaptación por formato</li>
+          <li>Landing pages para campañas o lanzamientos</li>
+          <li>Kit de prompts personalizado en plan Pro</li>
+        </ul>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-badge">Básico</div>
+          <div class="pricing-icon" aria-hidden="true">✦</div>
+          <h3 class="pricing-name">Señal</h3>
+          <p class="pricing-desc">Para marcas o proyectos que necesitan resolver una comunicación puntual con una estética cuidada y lista para publicar.</p>
+          <ul class="pricing-features">
+            <li>Dirección visual inicial</li>
+            <li>3 piezas finales listas para publicar</li>
+            <li>2 recursos visuales creados con IA</li>
+            <li>Adaptación a formatos digitales o impresión</li>
+            <li>Edición y ajuste final de las piezas</li>
+            <li>1 ronda de revisión por pieza</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+        <article class="pricing-card pricing-card-featured reveal reveal-delay-2">
+          <div class="pricing-badge pricing-badge-featured">Recomendado</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦</div>
+          <h3 class="pricing-name">Frecuencia</h3>
+          <p class="pricing-desc">Para marcas que necesitan una mini campaña, lanzamiento o comunicación visual con más presencia y coherencia estética.</p>
+          <ul class="pricing-features">
+            <li>Concepto visual de campaña</li>
+            <li>Hasta 6 piezas finales listas para publicar</li>
+            <li>Hasta 5 recursos visuales creados con IA</li>
+            <li>1 video (hasta 60 s) con edición o motion básico</li>
+            <li>Adaptaciones para redes, historias, banners o difusión digital</li>
+            <li>Edición, composición y retoque final</li>
+            <li>2 rondas de revisión por entregable</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-primary">Lo quiero</a>
+        </article>
+        <article class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-badge">Pro</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦✦</div>
+          <h3 class="pricing-name">Espectro</h3>
+          <p class="pricing-desc">Para marcas que quieren una campaña visual más completa, diferencial y con un sistema creativo que puedan seguir usando.</p>
+          <ul class="pricing-features">
+            <li>Dirección creativa integral</li>
+            <li>Sistema visual para campaña, lanzamiento o marca</li>
+            <li>Hasta 10 piezas finales listas para publicar</li>
+            <li>Hasta 8 recursos visuales avanzados creados con IA</li>
+            <li>2 videos (hasta 60 s) con edición, composición o motion graphics</li>
+            <li>Landing page simple y responsive para campaña o lanzamiento</li>
+            <li>Adaptaciones para redes, pauta, web o difusión digital</li>
+            <li>Kit completo de prompts personalizado para la marca</li>
+            <li>Guía breve de uso visual para mantener coherencia estética</li>
+            <li>Recomendaciones de herramientas y flujo de trabajo</li>
+            <li>Acompañamiento y revisiones por etapas</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+      </div>
+    </div>
+
+    <!-- PANEL: AUDITORÍA -->
+    <div class="services-panel" id="panel-auditoria" role="tabpanel" aria-labelledby="tab-auditoria">
+      <div class="services-panel-intro reveal">
+        <p class="services-panel-desc">Para negocios que sienten que algo no está funcionando. Analizamos tu marca desde adentro para encontrar qué está frenando tu crecimiento.</p>
+        <ul class="services-panel-includes">
+          <li>Análisis de coherencia visual</li>
+          <li>Detección de puntos de fricción</li>
+          <li>Revisión de presencia digital</li>
+          <li>Diagnóstico de comunicación</li>
+          <li>Recomendaciones estratégicas</li>
+        </ul>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card reveal reveal-delay-1">
+          <div class="pricing-badge">Básico</div>
+          <div class="pricing-icon" aria-hidden="true">✦</div>
+          <h3 class="pricing-name">Diagnóstico</h3>
+          <p class="pricing-desc">Una primera mirada estratégica sobre tu identidad visual y comunicación actual.</p>
+          <ul class="pricing-features">
+            <li>Revisión de logotipo e identidad actual</li>
+            <li>Análisis de coherencia visual básico</li>
+            <li>Revisión de perfil en redes sociales</li>
+            <li>Informe de hallazgos (PDF)</li>
+            <li>3 recomendaciones clave</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+        <article class="pricing-card pricing-card-featured reveal reveal-delay-2">
+          <div class="pricing-badge pricing-badge-featured">Recomendado</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦</div>
+          <h3 class="pricing-name">Estrategia</h3>
+          <p class="pricing-desc">Análisis completo de tu marca con hoja de ruta para mejorar tu comunicación.</p>
+          <ul class="pricing-features">
+            <li>Todo lo del plan Diagnóstico</li>
+            <li>Análisis de presencia digital completa</li>
+            <li>Benchmarking de competidores (3 marcas)</li>
+            <li>Detección de puntos de fricción</li>
+            <li>Diagnóstico de comunicación</li>
+            <li>Plan de acción priorizado</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-primary">Lo quiero</a>
+        </article>
+        <article class="pricing-card reveal reveal-delay-3">
+          <div class="pricing-badge">Pro</div>
+          <div class="pricing-icon" aria-hidden="true">✦✦✦</div>
+          <h3 class="pricing-name">Transformación</h3>
+          <p class="pricing-desc">Auditoría profunda + propuesta de rediseño estratégico para reposicionar tu marca.</p>
+          <ul class="pricing-features">
+            <li>Todo lo del plan Estrategia</li>
+            <li>Auditoría 360° completa</li>
+            <li>Propuesta de nueva dirección visual</li>
+            <li>Moodboard y referencias estratégicas</li>
+            <li>Presentación ejecutiva</li>
+            <li>Acompañamiento en implementación</li>
+          </ul>
+          <a href="contacto.html" class="btn btn-outline">Lo quiero</a>
+        </article>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- NOTA AL PIE -->
+  <section class="services-note section">
+    <div class="section-narrow">
+      <p class="services-note-text reveal">¿No encontrás lo que buscás? <strong>Todos los servicios son adaptables.</strong> Contame tu proyecto y armamos algo a tu medida.</p>
+      <a href="contacto.html" class="btn btn-teal reveal reveal-delay-1">Consultame sin compromiso</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <a href="mailto:valeriamartinez.agm@gmail.com" class="footer-email">valeriamartinez.agm@gmail.com</a>
+    <nav class="footer-links">
+      <a href="#" target="_blank" rel="noopener">linkedin</a>
+      <a href="#" target="_blank" rel="noopener">instagram</a>
+    </nav>
+    <p class="footer-copy">Política de privacidad &nbsp;·&nbsp; © 2026 Creado por Valeria Martínez</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    // TABS LOGIC
+    const tabs = document.querySelectorAll('.services-tab');
+    const panels = document.querySelectorAll('.services-panel');
+    const indicator = document.querySelector('.services-tab-indicator');
+
+    function activateTab(btn) {
+      const target = btn.dataset.target;
+      tabs.forEach(t => {
+        t.classList.remove('active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      panels.forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      document.getElementById('panel-' + target).classList.add('active');
+      // Move indicator
+      const rect = btn.getBoundingClientRect();
+      const parentRect = btn.parentElement.getBoundingClientRect();
+      if (indicator) {
+        indicator.style.width = rect.width + 'px';
+        indicator.style.left = (rect.left - parentRect.left) + 'px';
+      }
+      // Re-trigger reveals in new panel
+      document.querySelectorAll('#panel-' + target + ' .reveal').forEach(el => {
+        el.classList.remove('visible');
+        setTimeout(() => el.classList.add('visible'), 50);
+      });
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => activateTab(tab));
+    });
+
+    // Init indicator
+    window.addEventListener('load', () => {
+      const active = document.querySelector('.services-tab.active');
+      if (active && indicator) {
+        const rect = active.getBoundingClientRect();
+        const parentRect = active.parentElement.getBoundingClientRect();
+        indicator.style.width = rect.width + 'px';
+        indicator.style.left = (rect.left - parentRect.left) + 'px';
+      }
+      // Handle hash
+      const hash = window.location.hash.replace('#', '');
+      if (hash) {
+        const matchTab = document.querySelector(`[data-target="${hash}"]`);
+        if (matchTab) activateTab(matchTab);
+      }
+    });
+  </script>
+</body>
+</html>

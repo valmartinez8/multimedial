@@ -1,0 +1,8 @@
+# Cloudflare Pages / Netlify redirects
+# Garantiza que las rutas sin extensión funcionen
+
+/inicio     /index.html     200
+/portfolio  /portfolio.html 200
+/servicios  /servicios.html 200
+/adn        /adn.html       200
+/contacto   /contacto.html  200
